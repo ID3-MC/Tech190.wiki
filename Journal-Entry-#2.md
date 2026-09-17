@@ -1,1 +1,3 @@
 As I continued making flappy bird, I had to customize it in my own way due to the different bird I chose to use. For example, I had to make the gap between the pipes a bit larger, the pipe spawns needed to be a bit further apart so the game was actually possible and not reliant on a good pipe spawn. Other than that, so far it's been easier than I expected but I think that's partly due to following a tutorial.
+
+I believe I'm over halfway done with the game, all that's left is to finish the UI. add a game over screen for when the bird hits a pipe, and maybe sound effects if I have time. So far I've enjoyed the process since it turns out coding isn't as daunting as I thought it was.
