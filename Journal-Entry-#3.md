@@ -1,0 +1,1 @@
+For the final changes made to Flappy bird I finished up the UI and tried to make everything a bit more neat. I started with trying to make it so the pipes move further off screen before getting deleted, I changed the height offset so my bird could get through each gap, and I messed with the spawn rates a little bit so there's time to get the bird back into a neutral position.
