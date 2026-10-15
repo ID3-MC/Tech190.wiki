@@ -1,0 +1,1 @@
+I've gotten almost every asset I've needed for the game, I just need to find an asset for the enemies and a progress bar. The ten pager is coming along well, I just need to add the graphics and a few more pages. Aside from that, I am in a position where I can start coding things like the main menu, end screen, and general UI.
