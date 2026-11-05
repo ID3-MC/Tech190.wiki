@@ -1,0 +1,1 @@
+I've been making some progress, I found a playlist of someone making a game that's somewhat in line with how I want mine to look so I'm following that and making my own changes as I continue. I haven't looked into specific songs for each enemy yet but once I find a few that I like I can add them into the game.
