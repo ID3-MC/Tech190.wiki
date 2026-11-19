@@ -1,0 +1,1 @@
+Project is a bit tougher than I thought but I am pulling through, I might have to scrap a few concepts for the sake of time but hopefully I won't have to since I do want this to come out the way I envisioned it originally. I did run into a bit of a roadblock with the controls but decided that the game will just be played on arrow keys.
