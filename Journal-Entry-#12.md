@@ -1,0 +1,1 @@
+I finally got the arrow spawns and Lanes working. All that's left is to put finishing touches on the main menu, chart the songs and import them into unity, code the health loss and gain, and maybe add dialogue so the player knows what's going to happen.
